@@ -102,7 +102,9 @@ My Programming projects/
    │        ├─ sclide
    │        ├─ shiocus
    │        ├─ simulaii
-   │        └─ trainscii
+   │        ├─ trainscii
+   │        ├─ Treyonic
+   │        └─ Glyntern
    ├─ Python/
    │  ├─ private/
    │  │  ├─ appimage based packed software/
