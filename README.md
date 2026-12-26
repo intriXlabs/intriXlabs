@@ -132,6 +132,9 @@ My Programming projects/
 
 - **Continuous Exploration:** I constantly explore new technologies and concepts. My projects evolve alongside that learning process, allowing experimentation to become practical implementation.
 
+## personal Achievements and milestones
+[achievements.md](Achievements.md)
+
 ## Research Interests
 **Systems**: understanding the underlying mental models inventors had during the creation of systems such as operating systems, networks, compilers and other systems.<br>
 **My favourites**: Turing Tape mechanism, Procedural intelligent systems, Distributed systems, multi-purpose systems.
