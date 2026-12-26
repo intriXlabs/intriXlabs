@@ -111,6 +111,7 @@ My Programming projects/
    │  │  │  └─ in source codes
    │  │  ├─ html imerger
    │  │  └─ websiter
+   │  │  └─ Ilam package manager (pip install intrixlabs-ilam, use it now)
    │  └─ public/
    │     └─ Appimage based packed softwares/
    │        ├─ graphenit
